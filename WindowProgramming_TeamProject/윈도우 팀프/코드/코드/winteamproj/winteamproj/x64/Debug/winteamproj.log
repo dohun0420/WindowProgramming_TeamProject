@@ -1,0 +1,71 @@
+﻿  winteam.cpp
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(67,14): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(68,14): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(125,14): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(126,14): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(355,99): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(355,75): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(355,51): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(355,27): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(464,23): warning C4244: '초기화 중': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(465,23): warning C4244: '초기화 중': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(479,18): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(480,18): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(501,51): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(501,40): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(502,67): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(502,43): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(503,67): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(503,43): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(504,53): warning C4244: '인수': 'float'에서 'const unsigned __int64'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(504,73): warning C4244: '인수': 'float'에서 'const unsigned __int64'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(506,22): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(507,22): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(526,51): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(526,40): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(527,67): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(527,43): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(528,67): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(528,43): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(529,19): warning C4244: '초기화 중': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(530,19): warning C4244: '초기화 중': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(533,22): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(534,22): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(558,64): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(558,43): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(559,67): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(559,43): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(560,67): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(560,43): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(561,35): warning C4244: '인수': 'float'에서 'const unsigned __int64'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(561,73): warning C4244: '인수': 'float'에서 'const unsigned __int64'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(563,22): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(564,22): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(583,64): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(583,43): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(584,67): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(584,43): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(585,67): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(585,43): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(586,35): warning C4244: '인수': 'float'에서 'const unsigned __int64'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(586,73): warning C4244: '인수': 'float'에서 'const unsigned __int64'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(588,22): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(589,22): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(608,44): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(608,37): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(614,61): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(614,53): warning C4244: '인수': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(619,19): warning C4244: '초기화 중': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(620,19): warning C4244: '초기화 중': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(629,19): warning C4244: '초기화 중': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(630,19): warning C4244: '초기화 중': 'float'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(638,18): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(639,18): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(704,32): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(707,35): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(713,18): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(714,18): warning C4244: '=': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(1069,41): warning C4244: '=': 'float'에서 'LONG'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+D:\윈도우 팀프\코드\코드\winteamproj\winteamproj\winteam.cpp(1070,41): warning C4244: '=': 'float'에서 'LONG'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  LINK : D:\윈도우 팀프\코드\코드\winteamproj\x64\Debug\winteamproj.exe을(를) 찾을 수 없거나 마지막 증분 링크에 의해 빌드되지 않았습니다. 전체 링크를 수행하고 있습니다.
+  winteamproj.vcxproj -> D:\윈도우 팀프\코드\코드\winteamproj\x64\Debug\winteamproj.exe
